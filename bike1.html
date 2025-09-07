@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yamaha - SAIT Auto Parts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="./WhatsApp_Image_2025-09-02_at_15.19.46_1236f9df-removebg-preview.png" alt="SAIT Logo">
+      <h1>Yamaha - SAIT Auto Parts</h1>
+    </div>
+    <nav>
+      <button onclick="toggleMenu()">Menu</button>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Choose Model Year</h2>
+    <section class="grid">
+      <div class="card" onclick="location.href='bike1-2018.html'"><h3>2018</h3></div>
+      <div class="card" onclick="location.href='bike1-2019.html'"><h3>2019</h3></div>
+      <div class="card" onclick="location.href='bike1-2020.html'"><h3>2020</h3></div>
+      <div class="card" onclick="location.href='bike1-2021.html'"><h3>2021</h3></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SAIT Auto Parts. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>

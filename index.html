@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAIT Auto Parts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="./WhatsApp_Image_2025-09-02_at_15.19.46_1236f9df-removebg-preview.png" alt="SAIT Logo">
+      <h1>SAIT AUTO PARTS</h1>
+    </div>
+    <nav>
+      <button onclick="toggleMenu()">Menu</button>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Choose Your Bike</h2>
+    <section class="grid">
+      <div class="card" onclick="location.href='bike1.html'">
+        <img src="./ChatGPT Image Sep 6, 2025, 12_37_09 PM.png" alt="Yamaha">
+        <h2>Yamaha</h2>
+      </div>
+      <div class="card" onclick="location.href='bike2.html'">
+        <img src="./ChatGPT Image Sep 6, 2025, 12_33_59 PM.png" alt="Honda">
+        <h2>Honda</h2>
+      </div>
+        <div class="card" onclick="location.href='bike3.html'">
+        <img src="./ChatGPT Image Sep 6, 2025, 12_33_59 PM.png" alt="Honda">
+        <h2>RE</h2>
+      </div>
+        <div class="card" onclick="location.href='bike4.html'">
+        <img src="./ChatGPT Image Sep 6, 2025, 12_33_59 PM.png" alt="Honda">
+        <h2>scooty</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SAIT Auto Parts. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
